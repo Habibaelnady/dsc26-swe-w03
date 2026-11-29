@@ -1,22 +1,20 @@
-# AI usage
-
-Keep all three headings exactly as they are. If this file is missing or any heading is
-missing, the grader stops and gives 0 ("AI_USAGE.md missing or incomplete"). The content
-is not scored, but your Track Mentor reads it and the W8 defence can ask about it.
 
 ## Tools
 
-<!-- Which tools you used (ChatGPT, Copilot, Claude, Cursor, none...) and for which parts. -->
+- ChatGPT: Used to understand the task requirements, SQLAlchemy models, Alembic migrations, FastAPI implementation, transactions, idempotency, and rate limiting.
+- Visual Studio Code: Used to edit the project files.
+- PowerShell: Used to run the application, migrations, and tests.
 
 ## What AI got wrong
 
-<!-- At least one thing an assistant got wrong that you changed, and how you noticed
-(a test failed, the docs said otherwise, you ran it). -->
+The first suggested Transfer implementation used ForeignKey without importing it. I corrected the import before continuing.
 
 ## In my own words
 
-<!-- Answer without AI, one or two sentences each. -->
+### Why does a transfer to someone else's account return 404 and not 403?
 
-1. Why does a transfer to someone else's account return 404 and not 403?
+[Write your answer here in your own words.]
 
-2. What would happen to a customer if your idempotency record were written in a separate transaction after the transfer?
+### What would happen to a customer if your idempotency record were written in a separate transaction after the transfer?
+
+[Write your answer here in your own words.]
